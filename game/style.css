@@ -1,0 +1,32 @@
+/* Ember Isle: the page is a dark frame around the canvas; the game draws
+   everything else itself, including the whole HUD. */
+html,
+body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background: #0b1220;
+  overflow: hidden;
+}
+
+#stage {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  width: 100vw;
+}
+
+#game {
+  display: block;
+  max-width: 100vw;
+  max-height: 100vh;
+  aspect-ratio: 1280 / 800;
+  background: #155a78;
+  cursor: crosshair;
+  box-shadow: 0 0 60px rgba(0, 0, 0, 0.6);
+}
+
+#selftest {
+  display: none;
+}
